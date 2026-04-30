@@ -27,7 +27,12 @@ app.get("/", function (req, res) {
     title: "Home",
   });
 });
-
+app.get("/dark-welcome-page", function (req, res) {
+  res.render("dark-welcome-page", {
+    layout: "dark-welcome-page",
+    title: "Dark Welcome Page",
+  });
+});
 // Start server
 app.listen(3000, function () {
   console.log("Server running on http://localhost:3000");
